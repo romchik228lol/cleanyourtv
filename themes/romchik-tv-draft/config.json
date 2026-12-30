@@ -1,0 +1,15 @@
+{
+  "columns": 5,
+  "rows_below_dock": 1,
+  "background_color": "#050609",
+  "wallpaper": false,
+  "cinematic_home": true,
+  "dock_glass": true,
+  "icon_only_buttons": true,
+  "icon_only_inputs": true,
+  "app_glow": true,
+  "glow_style": "horizon",
+  "focus_overshoot": false,
+  "advanced_effects": false,
+  "reduced_motion": true
+}
