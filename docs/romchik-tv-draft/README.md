@@ -21,6 +21,6 @@ does not claim those features are working.
 
 ## Preview
 
-The screenshot in this folder is a design concept, not a capture from the TV. Replace it with
-a real 16:9 screenshot after the first installation and remote-control test before proposing
-this as a normal upstream theme.
+This folder intentionally contains no screenshot yet. A real 16:9 screenshot must be captured
+from the TV after the first installation and remote-control test before proposing this as a
+normal upstream theme.
